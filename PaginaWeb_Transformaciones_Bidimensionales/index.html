@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transformaciones 2D</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header class="header">
+    <h1>Transformaciones Bidimensionales</h1>
+    <p>Interactua con el mundo 2D</p>
+</header>
+
+
+
+<main class="main">
+<center>
+    <section class="intro">
+        <h2>Transformaciones Bidimensionales</h2>
+        <p>
+            Las transformaciones bidimensionales permiten modificar figuras en un plano (2D).
+            Se utilizan en gráficos, diseño, animaciones y videojuegos para mover, rotar o cambiar
+            el tamaño de objetos.
+        </p>
+    </section>
+
+    <section class="card">
+        
+        <h2>Traslación</h2>
+        <p>
+            La traslación mueve una figura de un lugar a otro sin cambiar su forma ni tamaño.
+            Todos los puntos se desplazan la misma distancia.
+        </p>
+        <br>
+
+        <p><strong>Ejemplo:</strong></p>
+        <p>
+        <br>
+            Si un punto está en (2, 3) y se traslada con el vector (4, -1),
+            su nueva posición será (6, 2).
+        </p>
+        <br>
+
+        <img src="imagenes/traslacion.png" alt="Ejemplo de traslación" class="img-ejemplo">
+    </section>
+
+    
+    <section class="card">
+        <h2>Escalamiento</h2>
+        <p>
+            El escalamiento cambia el tamaño de una figura. Puede hacerla más grande o más pequeña.
+        </p>
+        <br>
+
+        <p><strong>Ejemplo:</strong></p>
+        <p>
+            Un punto (2, 2) con un escalado de (2, 3) se transforma en (4, 6).
+        </p>
+        <br>
+
+        <img src="imagenes/escalamiento.png" alt="Ejemplo de escalamiento" class="img-ejemplo">
+    </section>
+
+   
+    <section class="card">
+        <h2>Rotación</h2>
+        <p>
+            La rotación gira una figura alrededor de un punto, generalmente el origen (0,0).
+        </p>
+        <br>
+
+        <p><strong>Ejemplo:</strong></p>
+        <p>
+            Un punto (x, y) rotado 90° se convierte en (-y, x).
+        </p>
+        <br>
+
+        <img src="imagenes/rotacion.jpg" alt="Ejemplo de rotación" class="img-ejemplo">
+    </section>
+
+    
+    <section class="card">
+        <h2>Sesgado (Shear)</h2>
+        <p>
+            El sesgado inclina una figura desplazando sus puntos en una dirección.
+        </p>
+<br>
+        <p><strong>Ejemplo:</strong></p>
+        <p>
+            Un cuadrado puede convertirse en un paralelogramo al aplicar sesgado horizontal.
+        </p>
+<br>
+        <img src="imagenes/sesgado.jpg" alt="Ejemplo de sesgado" class="img-ejemplo">
+    </section>
+
+
+    <section class="card">
+    <h2>Ejemplo con el que puede interactuar. Traslacion, escalamiento y rotacion</h2>
+    <p>Mueve, escala y rota la figura usando los controles:</p>
+
+    <canvas id="canvas2d"></canvas>
+
+    <div class="control-group">
+        <label>Traslación X</label>
+        <input type="range" id="tx" min="-200" max="200" value="0">
+    </div>
+
+    <div class="control-group">
+        <label>Traslación Y</label>
+        <input type="range" id="ty" min="-50" max="110" value="0">
+    </div>
+
+    <div class="control-group">
+        <label>Escala</label>
+        <input type="range" id="scale" min="0.5" max="3" step="0.1" value="1">
+    </div>
+
+    <div class="control-group">
+        <label>Rotación</label>
+        <input type="range" id="rotate" min="0" max="360" value="0">
+    </div>
+
+    <div class="control-group">
+    <label>Sesgado X</label>
+    <input type="range" id="shearX" min="-1" max="1" step="0.1" value="0">
+</div>
+
+<div class="control-group">
+    <label>Sesgado Y</label>
+    <input type="range" id="shearY" min="-1" max="1" step="0.1" value="0">
+</div>
+</section>
+
+</main>
+
+<footer class="footer">
+    <p>Transformaciones bidimencionales por Julian Solano Noyola</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
